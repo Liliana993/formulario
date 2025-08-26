@@ -25,6 +25,6 @@ document.getElementById("my-form").addEventListener("submit", function(event){
     if(errors.length > 0){
         document.getElementById('error').innerHTML = errors.join('<br>');
     }else {
-        document.getElementById('error').innerHTML = 'Successfully'
+        document.getElementById('error').innerHTML = 'Successfully';
     }
 })
